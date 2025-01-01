@@ -1,0 +1,13 @@
+{
+  "name": "project",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "lint": "echo 'no-op lint'",
+    "test": "node test.js",
+    "build": "echo 'no-op build'"
+  },
+  "dependencies": {
+    "picocolors": "^1.1.0"
+  }
+}
